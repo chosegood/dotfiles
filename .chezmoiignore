@@ -1,0 +1,11 @@
+# Secrets and cached credentials — never manage these, the repo is public.
+.secrets.env
+.config/cliamp/secrets.env
+.config/cliamp/qobuz_credentials.json
+.config/cliamp/tidal_credentials.json
+
+# cliamp runtime state
+.config/cliamp/cliamp.log
+.config/cliamp/cliamp.sock
+.config/cliamp/cliamp.sock.lock
+.config/cliamp/history.json

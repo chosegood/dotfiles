@@ -30,6 +30,9 @@ _comp_options+=(globdots) #hidden files
 
 source ~/.env
 
+#Secrets (unmanaged, not in this repo — see README)
+[ -r ~/.secrets.env ] && source ~/.secrets.env
+
 #Load zsh-syntax-highlighting
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh 2>/dev/null
 source /usr/share/fzf/key-bindings.zsh

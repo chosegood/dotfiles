@@ -1,0 +1,14 @@
+theme = ""
+visualizer = "ClassicPeak"
+
+repeat = "All"
+
+[spotify]
+enabled = true
+bitrate = 320
+
+[jellyfin]
+enabled = true
+url     = "${CLIAMP_JELLYFIN_URL}"
+token   = "${CLIAMP_JELLYFIN_TOKEN}"
+user_id = "${CLIAMP_JELLYFIN_USER_ID}"
